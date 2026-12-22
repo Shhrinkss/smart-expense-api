@@ -1,0 +1,1 @@
+"""Smart Expense API package."""
